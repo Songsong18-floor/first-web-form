@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 2rem 1rem;
+}
+
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+fieldset {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+}
+
+
+label {
+  display: block;
+  margin-top: 0.75rem;
+  margin-bottom: 0.25rem;
+}
+
+
+input {
+  width: 100%;
+  padding: 0.5rem;
+  box-sizing: border-box;
+}
